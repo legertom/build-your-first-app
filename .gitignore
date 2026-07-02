@@ -1,0 +1,9 @@
+# Local Claude Code settings (per-machine, not shared) — but DO keep .claude/commands/
+.claude/settings.local.json
+
+# OS noise
+.DS_Store
+
+# Node (if the app or experiments get built inside this folder)
+node_modules/
+.next/
